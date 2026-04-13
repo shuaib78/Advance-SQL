@@ -108,8 +108,9 @@ CREATE TABLE ProductArchive (
     ProductName VARCHAR(100),
     Category VARCHAR(50),
     Price INT,
-    DeletedAt DATETIME
-);
+    DeletedAt DATETIME 
+
+),
 
 DELIMITER //
 CREATE TRIGGER after_product_delete
